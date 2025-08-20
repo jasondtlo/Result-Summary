@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body {
+    display: flex;
+    margin: auto;
+    margin-top: 10%;
+    margin-bottom: 10%;
+    font-family: "Hanken Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    background-color:  hsl(221, 100%, 96%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.flexx {
+    display: flex;
+    flex-direction: row;
+    background-color: white;
+    border-radius: 40px;
+}
+.fullbg {
+    /* box-sizing: border-box; */
+    width: 480px;
+    height: 730px;
+}
+#purplebg {
+    background-image: linear-gradient(hsl(252, 100%, 67%),  hsl(241, 81%, 54%));
+    border-radius: 40px;
+    
+}
+#purplebg h3 {
+    color: hsl(241, 100%, 89%);
+    display: flex;
+    justify-content: center;
+    padding-top: 5%;
+    font-size: 30px;
+    font-weight: 600;
+}
+.purplec {
+    background-image: linear-gradient(hsla(256, 72%, 46%, 1),hsla(241, 72%, 46%, 0));
+    border-radius: 100%;
+    width: 250px;
+    height: 250px;
+    border-width: 230px;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    margin-top: 50px;
+    text-align: center;
+}
+.purplec h1 {
+    color: white;
+    display: flex;
+    margin: auto;
+    align-items: center;
+    padding-top: 59px;
+    justify-content: center;
+    font-size: 65px;
+    font-weight: 800;
+    font-size: 80px;
+}
+.purplec p {
+    color: hsl(241, 94%, 79%) !important;
+    top: -59px !important;
+    font-size: 22px !important;
+}
+#purplebg h2 {
+    color: hsl(221, 100%, 96%);
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    padding-top: 60px;
+    font-size: 50px;
+}
+#purplebg p {
+    color: hsl(241, 100%, 89%);
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    padding: 56px;
+    top: -29px;
+    font-size: 25px;
+}
+#Summary {
+    font-size: 39px;
+    padding-left: 40px;
+    padding-top: 20px;
+}
+.scores {
+    padding-top: 1px;
+    padding-left: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.scorebrdn {
+    font-size: 22px;
+    width: 340px;
+    height: 85px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 19px;
+    padding-right: 34px;
+    padding-left: 25px;
+}
+.scorebrdn h5 {
+    position: relative;
+    top: -19px;
+    right: -15px;
+    font-size: 27px;
+    font-weight: 800;
+    color: hsl(224, 30%, 27%);
+}
+.scorebrdn h5 span {
+    color: hsl(219, 14%, 63%);
+}
+.icon-text {
+    font-size: 25px;
+    display: flex;
+    gap: 15px;
+}
+.icon-text h3 {
+    position: relative;
+    top: -6.5px;
+}
+#text1 {
+    color: hsl(0, 100%, 67%);
+}
+#text2 {
+    color: hsl(39, 100%, 56%);
+}
+#text3 {
+    color: hsl(166, 100%, 37%);
+}
+#text4 {
+    color: hsl(234, 85%, 45%)
+}
+#area1 {
+    background-color: hsl(0, 100%, 96%);
+}
+#area2 {
+    background-color: hsl(35, 92%, 95%);
+}
+#area3 {
+    background-color: hsl(167, 100%, 93%);
+}
+#area4 {
+    background-color: hsl(232, 100%, 93%);
+}
+.button {
+    display: flex;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    width: 400px;
+    height: 75px;
+    font-size: 25px;
+    font-family: "Hanken Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    border-radius: 50px;
+    border-color: rgba(245, 222, 179, 0);
+    cursor: pointer ;
+    color: white;
+    background-color: hsl(224, 30%, 27%);
+}
+.button:hover{
+    background-image: linear-gradient(hsl(252, 100%, 67%),  hsl(241, 81%, 54%));
+}
